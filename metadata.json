@@ -1,0 +1,6 @@
+{
+  "name": "SkillForge — Interactive Semiconductor & Hardware Engineering Studio",
+  "description": "Interactive silicon wafer to PCB engineering studio featuring semiconductor fundamentals, RTL-to-GDSII pipeline explorer, live logic gate and timing analyzer lab, PWM oscilloscope and bench calculators, 40-MCU pinout and replacement finder, 180 complete hardware builds with full .ino/.py firmware and 5-category BOMs, pure CSS 3D assembly viewer, Cmd+K launcher, auto-merged shopping list, and feedback log.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
